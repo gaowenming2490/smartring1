@@ -431,8 +431,8 @@
       <Focus>0</Focus>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\..\User\main_04.c</PathWithFileName>
-      <FilenameWithoutPath>main_04.c</FilenameWithoutPath>
+      <PathWithFileName>..\..\User\main_wendu.c</PathWithFileName>
+      <FilenameWithoutPath>main_wendu.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
     </File>
@@ -511,6 +511,19 @@
       <bDave2>0</bDave2>
       <PathWithFileName>..\..\User\bsp_led500.h</PathWithFileName>
       <FilenameWithoutPath>bsp_led500.h</FilenameWithoutPath>
+      <RteFlg>0</RteFlg>
+      <bShared>0</bShared>
+    </File>
+    <File>
+      <GroupNumber>4</GroupNumber>
+      <FileNumber>18</FileNumber>
+      <FileType>5</FileType>
+      <tvExp>0</tvExp>
+      <Focus>0</Focus>
+      <tvExpOptDlg>0</tvExpOptDlg>
+      <bDave2>0</bDave2>
+      <PathWithFileName>..\..\User\bsp_wendu.h</PathWithFileName>
+      <FilenameWithoutPath>bsp_wendu.h</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
     </File>
